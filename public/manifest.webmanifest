@@ -1,0 +1,10 @@
+{
+  "name": "آکادمی مسیر",
+  "short_name": "مسیر",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f5ed",
+  "theme_color": "#264d3b"
+}
